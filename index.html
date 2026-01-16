@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Tasbih - তসবীহ কাউন্টার</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app-wrapper">
+        <h1 class="main-title">Digital Tasbih</h1>
+        <p class="subtitle">পবিত্রতা ছড়িয়ে দিন মনে ও প্রাণে</p>
+
+        <div class="main-card">
+            <div class="cycle-box">
+                <span id="cnt">Cycles: 0</span>
+            </div>
+
+            <div class="counter-circle">
+                <div id="counter">0</div>
+                <small>Tasbih Count (0-100)</small>
+            </div>
+
+            <div class="action-buttons">
+                <button class="btn reset-btn" onclick="reset()">RESET</button>
+                <button class="btn count-btn" onclick="increase()">COUNT</button>
+                <button class="btn remove-btn" onclick="decrease()">REMOVE</button>
+            </div>
+        </div>
+
+        <p class="footer-text">✨ The Universal Sound of Peace ✨</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,124 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: radial-gradient(circle at center, #1e3a5f 0%, #0a192f 100%);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Segoe UI', Roboto, sans-serif;
+    color: white;
+}
+
+.app-wrapper {
+    text-align: center;
+    width: 100%;
+    max-width: 400px;
+    padding: 20px;
+}
+
+.main-title {
+    color: #00ff88;
+    font-size: 2.5rem;
+    text-shadow: 0 0 15px rgba(0, 255, 136, 0.5);
+    margin-bottom: 5px;
+}
+
+.subtitle {
+    color: #8892b0;
+    font-size: 0.9rem;
+    margin-bottom: 30px;
+}
+
+.main-card {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 40px;
+    padding: 40px 20px;
+    box-shadow: 0 25px 50px rgba(0, 0, 0, 0.3);
+}
+
+.cycle-box {
+    background: rgba(0, 255, 136, 0.1);
+    color: #00ff88;
+    padding: 8px 20px;
+    border-radius: 50px;
+    display: inline-block;
+    margin-bottom: 25px;
+    font-weight: bold;
+    border: 1px solid rgba(0, 255, 136, 0.3);
+}
+
+.counter-circle {
+    width: 180px;
+    height: 180px;
+    border: 8px solid #00ff88;
+    border-radius: 50%;
+    margin: 0 auto 35px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 0 30px rgba(0, 255, 136, 0.2), inset 0 0 20px rgba(0, 255, 136, 0.2);
+}
+
+#counter {
+    font-size: 4.5rem;
+    font-weight: 800;
+}
+
+.counter-circle small {
+    font-size: 0.7rem;
+    color: #8892b0;
+}
+
+.action-buttons {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 15px;
+}
+
+.btn {
+    padding: 15px;
+    border: none;
+    border-radius: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-size: 1rem;
+}
+
+.count-btn {
+    background: linear-gradient(135deg, #00ff88, #00bd65);
+    color: #0a192f;
+    order: -1; 
+    font-size: 1.2rem;
+    padding: 20px;
+}
+
+.reset-btn {
+    background: #ffcc00;
+    color: #333;
+}
+
+.remove-btn {
+    background: #007bff;
+    color: white;
+}
+
+.btn:active {
+    transform: scale(0.95);
+    opacity: 0.9;
+}
+
+.footer-text {
+    margin-top: 30px;
+    font-size: 0.8rem;
+    color: #4a5d7e;
+    font-style: italic;
+}
